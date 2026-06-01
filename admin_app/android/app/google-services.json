@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "663665430874",
+    "project_id": "bookswap-c72a6",
+    "storage_bucket": "bookswap-c72a6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663665430874:android:e9f4bc0c67d9e580b12363",
+        "android_client_info": {
+          "package_name": "com.example.admin_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfzG1P6x3PaSxwmiCiz-Wk2YGMxvz6gGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663665430874:android:42935aadc20de19db12363",
+        "android_client_info": {
+          "package_name": "com.example.fluter_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfzG1P6x3PaSxwmiCiz-Wk2YGMxvz6gGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:663665430874:android:15a135f4fc5afc5bb12363",
+        "android_client_info": {
+          "package_name": "com.example.user_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfzG1P6x3PaSxwmiCiz-Wk2YGMxvz6gGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
